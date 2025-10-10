@@ -9171,7 +9171,7 @@
                             "UDS3_value": "strplit(FRMDATED1A, \"/\")",
                             "UDS4_value": "paste(VISITMO__D1, \"/\", VISITDAY_D1, \"/\", VISITYR_D1)",
                             "reversible": "Yes",
-                            "note": "Structured mapping presented as R expression"
+                            "note": "Merging rule presented as R expression"
                         }
                     ]
                 }
@@ -9243,7 +9243,7 @@
                             "UDS3_value": "strplit(FRMDATED1B, \"/\")",
                             "UDS4_value": "paste(VISITMO__D1, \"/\", VISITDAY_D1, \"/\", VISITYR_D1)",
                             "reversible": "Yes",
-                            "note": "Structured mapping presented as R expression"
+                            "note": "Merging rule presented as R expression"
                         }
                     ]
                 }
