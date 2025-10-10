@@ -11884,7 +11884,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-15",
-                            "UDS4_value": "0-15",
+                            "UDS4_value": "0-15, 95-98",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -11945,7 +11945,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-15",
-                            "UDS4_value": "0-15",
+                            "UDS4_value": "0-15, 95-98",
                             "reversible": "NA",
                             "note": "NA"
                         }
