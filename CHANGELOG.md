@@ -34,4 +34,4 @@ Keeps track of template and JSON changes.
         * In D1a_D1b UDS4 REDCap sheet:
             * PPASYNT: updated “Response LABELS" (swapped 4 and 5)
         * In Template Mappings REDCap:
-            * PPASYNT: updated "Conformity" row “UDSV4 Value” to 4
+            * PPASYNT: updated "Response LEVELS" row “UDSV4 Value” to 4
