@@ -11264,8 +11264,8 @@
                     "mappings": [
                         {
                             "UDS3_value": "Rey Auditory Verbal Learning: Trial 4 intrusions",
-                            "UDS4_value": "0-15, 95-98",
-                            "reversible": "NA",
+                            "UDS4_value": "(C2 Q12h/C2T Q6h) Trial 4 -- Intrusions",
+                            "reversible": "Yes",
                             "note": "NA"
                         }
                     ]
@@ -11884,7 +11884,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-15",
-                            "UDS4_value": "0-15, 95-98",
+                            "UDS4_value": "0-15",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -11945,7 +11945,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-15",
-                            "UDS4_value": "0-15, 95-98",
+                            "UDS4_value": "0-15",
                             "reversible": "NA",
                             "note": "NA"
                         }
