@@ -1594,7 +1594,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "15-110",
-                            "UDS4_value": "15-110",
+                            "UDS4_value": "5-110",
                             "reversible": "Yes",
                             "note": "NA"
                         }
@@ -5811,6 +5811,67 @@
             ]
         },
         {
+            "UDS3_variable": "BEAGE",
+            "UDS4_variable": "BEHAGE",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "B9",
+                            "UDS4_value": "B9",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "12",
+                            "UDS4_value": "12g",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "12. Based on the clinician's assessment, at what age did the behavioral symptoms begin?<br><br>(The clinician must use his/her best judgment to estimate an age of onset.)",
+                            "UDS4_value": "12g. If any of the mood-related behavioral changes in 12a-12f are present, at what age did they begin? (The clinician must use their best judgment to estimate an age of onset.)",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Entry integer",
+                            "UDS4_value": "Entry integer",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "15-110",
+                            "UDS4_value": "5-110",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "UDS3_variable": "FORMVER__B9",
             "UDS4_variable": "FORMVER__B9",
             "crosswalk_mappings": [
@@ -6505,8 +6566,8 @@
                     "mapping_type": "UDS REDCap question number",
                     "mappings": [
                         {
-                            "UDS3_value": "12",
-                            "UDS4_value": "12g",
+                            "UDS3_value": 12,
+                            "UDS4_value": "12s",
                             "reversible": "Conditional",
                             "note": "Should only map if BEPERCH==\"1 Yes\" OR BEDISIN==\"1 Yes\""
                         }
@@ -6539,7 +6600,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "15-110",
-                            "UDS4_value": "15-110",
+                            "UDS4_value": "5-110",
                             "reversible": "Conditional",
                             "note": "Should only map if BEPERCH==\"1 Yes\" OR BEDISIN==\"1 Yes\""
                         }
@@ -6672,7 +6733,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "15-110",
-                            "UDS4_value": "15-110",
+                            "UDS4_value": "9-110",
                             "reversible": "Yes",
                             "note": "NA"
                         }

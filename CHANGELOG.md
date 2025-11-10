@@ -2,6 +2,15 @@
 
 Keeps track of template and JSON changes.
 
+## November Release - 11/12/2025
+
+* B8
+   * RMMODEB8: Edited “Conformity” and “Response labels” for RMMODEB8 to include “1 = Telephone”
+
+* B9
+   * COGAGE: change minimum value to 9
+   * BEHAGE, PSYCHAGE, PERCHAGE, BEREMAGO: change minimum value to 5
+
 ## October Release - 10/14/2025
 
 * A1_UDS4
