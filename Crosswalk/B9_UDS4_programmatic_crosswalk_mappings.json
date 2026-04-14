@@ -1542,67 +1542,6 @@
             ]
         },
         {
-            "UDS3_variable": "BEREMAGO",
-            "UDS4_variable": "BEREMAGO",
-            "crosswalk_remappings": [
-                {
-                    "mapping_type": "UDS form",
-                    "mappings": [
-                        {
-                            "UDS3_value": "B9",
-                            "UDS4_value": "B9",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap question number",
-                    "mappings": [
-                        {
-                            "UDS3_value": "9h1",
-                            "UDS4_value": "12t1",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap field label",
-                    "mappings": [
-                        {
-                            "UDS3_value": "9h1. If yes, at what age did the REM sleep behavior disorder begin?<br><br>(The clinician must use his/her best judgment to estimate an age of onset.)",
-                            "UDS4_value": "12t1. IF YES, at what age did the dream enactment behavior begin?",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Data type",
-                    "mappings": [
-                        {
-                            "UDS3_value": "Entry integer",
-                            "UDS4_value": "Entry integer",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Conformity",
-                    "mappings": [
-                        {
-                            "UDS3_value": "15-110",
-                            "UDS4_value": "5-110",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "UDS3_variable": "BEVHALL",
             "UDS4_variable": "BEVHALL",
             "crosswalk_remappings": [
@@ -5872,6 +5811,67 @@
             ]
         },
         {
+            "UDS3_variable": "BEREMAGO",
+            "UDS4_variable": "BEREMAGO",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "B9",
+                            "UDS4_value": "B9",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "9h1",
+                            "UDS4_value": "12t1",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "9h1. If yes, at what age did the REM sleep behavior disorder begin?<br><br>(The clinician must use his/her best judgment to estimate an age of onset.)",
+                            "UDS4_value": "12t1. IF YES, at what age did the dream enactment behavior begin?",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Entry integer",
+                            "UDS4_value": "Entry integer",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "15-110",
+                            "UDS4_value": "5-110",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "UDS3_variable": "FORMVER__B9",
             "UDS4_variable": "FORMVER__B9",
             "crosswalk_mappings": [
@@ -6672,7 +6672,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "15-110",
-                            "UDS4_value": "15-110",
+                            "UDS4_value": "9-120",
                             "reversible": "Conditional",
                             "note": "ADRC should map COGFLAGO to COGAGE only when DECAGE is blank"
                         }
@@ -6733,7 +6733,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "15-110",
-                            "UDS4_value": "9-110",
+                            "UDS4_value": "9-120",
                             "reversible": "Yes",
                             "note": "NA"
                         }

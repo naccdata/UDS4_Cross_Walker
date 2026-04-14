@@ -1,172 +1,6 @@
 {
     "Direct_Mappings": [
         {
-            "UDS3_variable": "DADAGEO",
-            "UDS4_variable": "DADAGEO",
-            "crosswalk_remappings": [
-                {
-                    "mapping_type": "UDS Form",
-                    "mappings": [
-                        {
-                            "UDS3_value": "A3",
-                            "UDS4_value": "A3",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap question number",
-                    "mappings": [
-                        {
-                            "UDS3_value": "5b7",
-                            "UDS4_value": "1b6",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap field label",
-                    "mappings": [
-                        {
-                            "UDS3_value": "5b7. Father - Age of onset",
-                            "UDS4_value": "1b6. Father -- Age of onset",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Data type",
-                    "mappings": [
-                        {
-                            "UDS3_value": "Numeric factor",
-                            "UDS4_value": "Entry integer",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Conformity",
-                    "mappings": [
-                        {
-                            "UDS3_value": "0-110, 999",
-                            "UDS4_value": "0-110, 999",
-                            "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LEVELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999",
-                            "UDS4_value": "999",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LABELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999 = unknown",
-                            "UDS4_value": "999=unknown",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "UDS3_variable": "KID###AGO",
-            "UDS4_variable": "KID###AGO",
-            "crosswalk_remappings": [
-                {
-                    "mapping_type": "UDS Form",
-                    "mappings": [
-                        {
-                            "UDS3_value": "A3",
-                            "UDS4_value": "A3",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap question number",
-                    "mappings": [
-                        {
-                            "UDS3_value": "7a7-7o7",
-                            "UDS4_value": "3a6-3o6",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap field label",
-                    "mappings": [
-                        {
-                            "UDS3_value": "7a7.-7o7. Child ### - Age of onset",
-                            "UDS4_value": "3a6.-3o6. Child ### -- Age of onset",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Data type",
-                    "mappings": [
-                        {
-                            "UDS3_value": "Numeric factor",
-                            "UDS4_value": "Entry integer",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Conformity",
-                    "mappings": [
-                        {
-                            "UDS3_value": "0-110, 999",
-                            "UDS4_value": "0-110, 999",
-                            "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LEVELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999",
-                            "UDS4_value": "999",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LABELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999 = unknown",
-                            "UDS4_value": "999=unknown",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
             "UDS3_variable": "KIDS",
             "UDS4_variable": "KIDS",
             "crosswalk_remappings": [
@@ -221,89 +55,6 @@
                             "UDS3_value": "0-15",
                             "UDS4_value": "0-15",
                             "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "UDS3_variable": "MOMAGEO",
-            "UDS4_variable": "MOMAGEO",
-            "crosswalk_remappings": [
-                {
-                    "mapping_type": "UDS Form",
-                    "mappings": [
-                        {
-                            "UDS3_value": "A3",
-                            "UDS4_value": "A3",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap question number",
-                    "mappings": [
-                        {
-                            "UDS3_value": "5a7",
-                            "UDS4_value": "1a6",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap field label",
-                    "mappings": [
-                        {
-                            "UDS3_value": "5a7. Mother - Age of onset",
-                            "UDS4_value": "1a6. Mother -- Age of onset",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Data type",
-                    "mappings": [
-                        {
-                            "UDS3_value": "Numeric factor",
-                            "UDS4_value": "Entry integer",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Conformity",
-                    "mappings": [
-                        {
-                            "UDS3_value": "0-110, 999",
-                            "UDS4_value": "0-110, 999",
-                            "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LEVELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999",
-                            "UDS4_value": "999",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LABELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999 = unknown",
-                            "UDS4_value": "999=unknown",
-                            "reversible": "Yes",
                             "note": "NA"
                         }
                     ]
@@ -492,89 +243,6 @@
                             "UDS3_value": "Any text or numbers with the exception of single quotes (‘), double quotes (“), ampersands (&), and percentage signs (%)",
                             "UDS4_value": "Any text or numbers with the exception of single quotes (‘), double quotes (“), ampersands (&), and percentage signs (%)",
                             "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "UDS3_variable": "SIB###AGO",
-            "UDS4_variable": "SIB###AGO",
-            "crosswalk_remappings": [
-                {
-                    "mapping_type": "UDS Form",
-                    "mappings": [
-                        {
-                            "UDS3_value": "A3",
-                            "UDS4_value": "A3",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap question number",
-                    "mappings": [
-                        {
-                            "UDS3_value": "6a7-6t7",
-                            "UDS4_value": "2a6-2t6",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "UDS REDCap field label",
-                    "mappings": [
-                        {
-                            "UDS3_value": "6a7.-6t7. Sibling ### - Age of onset",
-                            "UDS4_value": "2a6.-2t6. Sibling ### -- Age of onset",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Data type",
-                    "mappings": [
-                        {
-                            "UDS3_value": "Numeric factor",
-                            "UDS4_value": "Number with factor",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Conformity",
-                    "mappings": [
-                        {
-                            "UDS3_value": "0-110, 999",
-                            "UDS4_value": "0-110, 999",
-                            "reversible": "NA",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LEVELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999",
-                            "UDS4_value": "999",
-                            "reversible": "Yes",
-                            "note": "NA"
-                        }
-                    ]
-                },
-                {
-                    "mapping_type": "Response LABELS",
-                    "mappings": [
-                        {
-                            "UDS3_value": "999 = unknown",
-                            "UDS4_value": "999=unknown",
-                            "reversible": "Yes",
                             "note": "NA"
                         }
                     ]
@@ -1449,6 +1117,89 @@
             ]
         },
         {
+            "UDS3_variable": "DADAGEO",
+            "UDS4_variable": "DADAGEO",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS Form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "A3",
+                            "UDS4_value": "A3",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "5b7",
+                            "UDS4_value": "1b6",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "5b7. Father - Age of onset",
+                            "UDS4_value": "1b6. Father -- Age of onset",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Numeric factor",
+                            "UDS4_value": "Entry integer",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "0-110, 999",
+                            "UDS4_value": "0-120, 999",
+                            "reversible": "NA",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LEVELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999",
+                            "UDS4_value": "999",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LABELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999 = unknown",
+                            "UDS4_value": "999=unknown",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "UDS3_variable": "DADDAGE",
             "UDS4_variable": "DADDAGE",
             "crosswalk_mappings": [
@@ -1501,7 +1252,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-110, 888, 999",
-                            "UDS4_value": "0-110, 888, 999",
+                            "UDS4_value": "0-120, 888, 999",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -2048,7 +1799,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-110, 888, 999",
-                            "UDS4_value": "0-110, 888, 999",
+                            "UDS4_value": "0-120, 888, 999",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -2093,6 +1844,89 @@
                         {
                             "UDS3_value": "999 = Unknown",
                             "UDS4_value": "999 = Unknown",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "UDS3_variable": "KID###AGO",
+            "UDS4_variable": "KID###AGO",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS Form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "A3",
+                            "UDS4_value": "A3",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "7a7-7o7",
+                            "UDS4_value": "3a6-3o6",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "7a7.-7o7. Child ### - Age of onset",
+                            "UDS4_value": "3a6.-3o6. Child ### -- Age of onset",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Numeric factor",
+                            "UDS4_value": "Entry integer",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "0-110, 999",
+                            "UDS4_value": "0-120, 999",
+                            "reversible": "NA",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LEVELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999",
+                            "UDS4_value": "999",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LABELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999 = unknown",
+                            "UDS4_value": "999=unknown",
                             "reversible": "Yes",
                             "note": "NA"
                         }
@@ -2504,6 +2338,89 @@
             ]
         },
         {
+            "UDS3_variable": "MOMAGEO",
+            "UDS4_variable": "MOMAGEO",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS Form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "A3",
+                            "UDS4_value": "A3",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "5a7",
+                            "UDS4_value": "1a6",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "5a7. Mother - Age of onset",
+                            "UDS4_value": "1a6. Mother -- Age of onset",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Numeric factor",
+                            "UDS4_value": "Entry integer",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "0-110, 999",
+                            "UDS4_value": "0-120, 999",
+                            "reversible": "NA",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LEVELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999",
+                            "UDS4_value": "999",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LABELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999 = unknown",
+                            "UDS4_value": "999=unknown",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
             "UDS3_variable": "MOMDAGE",
             "UDS4_variable": "MOMDAGE",
             "crosswalk_mappings": [
@@ -2556,7 +2473,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-110, 888, 999",
-                            "UDS4_value": "0-110, 888, 999",
+                            "UDS4_value": "0-120, 888, 999",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -2959,7 +2876,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "0-110, 888, 999",
-                            "UDS4_value": "0-110, 888, 999",
+                            "UDS4_value": "0-120, 888, 999",
                             "reversible": "NA",
                             "note": "NA"
                         }
@@ -3004,6 +2921,89 @@
                         {
                             "UDS3_value": "999 = Unknown",
                             "UDS4_value": "999 = Unknown",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "UDS3_variable": "SIB###AGO",
+            "UDS4_variable": "SIB###AGO",
+            "crosswalk_mappings": [
+                {
+                    "mapping_type": "UDS Form",
+                    "mappings": [
+                        {
+                            "UDS3_value": "A3",
+                            "UDS4_value": "A3",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap question number",
+                    "mappings": [
+                        {
+                            "UDS3_value": "6a7-6t7",
+                            "UDS4_value": "2a6-2t6",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "UDS REDCap field label",
+                    "mappings": [
+                        {
+                            "UDS3_value": "6a7.-6t7. Sibling ### - Age of onset",
+                            "UDS4_value": "2a6.-2t6. Sibling ### -- Age of onset",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Data type",
+                    "mappings": [
+                        {
+                            "UDS3_value": "Numeric factor",
+                            "UDS4_value": "Number with factor",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Conformity",
+                    "mappings": [
+                        {
+                            "UDS3_value": "0-110, 999",
+                            "UDS4_value": "0-120, 999",
+                            "reversible": "NA",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LEVELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999",
+                            "UDS4_value": "999",
+                            "reversible": "Yes",
+                            "note": "NA"
+                        }
+                    ]
+                },
+                {
+                    "mapping_type": "Response LABELS",
+                    "mappings": [
+                        {
+                            "UDS3_value": "999 = unknown",
+                            "UDS4_value": "999=unknown",
                             "reversible": "Yes",
                             "note": "NA"
                         }

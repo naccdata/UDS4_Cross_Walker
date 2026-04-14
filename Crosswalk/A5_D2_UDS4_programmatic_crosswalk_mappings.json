@@ -3446,9 +3446,9 @@
                     "mappings": [
                         {
                             "UDS3_value": "1-2",
-                            "UDS4_value": "1-2",
+                            "UDS4_value": "1-6",
                             "reversible": "NA",
-                            "note": "NA"
+                            "note": "Variable merging onto UDS4 should prioritize value from UDS3 D2"
                         }
                     ]
                 },

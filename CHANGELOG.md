@@ -2,6 +2,10 @@
 
 Keeps track of template and JSON changes.
 
+## April Release - 04/14/2026
+
+* Updates to A3, A5D2, and B9
+
 ## November Release - 11/12/2025
 
 * B8
