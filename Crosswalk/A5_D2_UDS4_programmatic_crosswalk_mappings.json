@@ -9241,7 +9241,7 @@
                     "mappings": [
                         {
                             "UDS3_value": "1900-current year, 9999",
-                            "UDS4_value": "10-110, 999",
+                            "UDS4_value": "0-110, 999",
                             "reversible": "Yes",
                             "note": "NA"
                         }
